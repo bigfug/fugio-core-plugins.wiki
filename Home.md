@@ -1,6 +1,6 @@
 Welcome to the fugio-core-plugins wiki!
 
 ## Plugins
-- [[Audio]]
-- [[Core]]
+- [[Audio|Audio (Plugin)]]
+- [[Core|Core (Plugin)]]
 
