@@ -1,9 +1,9 @@
 ## Audio Plugin
 
 ### Nodes
-- [[VCF (Node)]]
+- [[VCF|VCF (Node)]]
 
 ### Pins
-- [[Audio (Pin)]]
-- [[FFT (Pin)]]
+- [[Audio|Audio (Pin)]]
+- [[FFT|FFT (Pin)]]
 
